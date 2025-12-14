@@ -1,0 +1,63 @@
+/* 1.Main Background: Clean Gradient (No Image) */
+.root {
+    /* Modern Blue-Purple Gradient */
+    -fx-background-color: linear-gradient(to bottom right, #4facfe, #00f2fe);
+    -fx-font-family: 'Segoe UI', sans-serif;
+}
+
+/* 2.The Card: Brighter and more solid */
+.weather-card {
+    -fx-background-color: rgba(255, 255, 255, 0.75); /* Almost solid white */
+    -fx-background-radius: 25px;
+    /* Stronger shadow to pop it off the screen */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 20, 0, 0, 10);
+    -fx-padding: 40px;
+    -fx-min-width: 300px;
+    -fx-alignment: center;
+}
+
+/* 3.Text Styles */
+.city-label {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2d3436;
+}
+
+.temp-label {
+    -fx-font-size: 56px; /* Bigger and clearer */
+    -fx-font-weight: bold;
+    -fx-text-fill: #2d3436;
+}
+
+.details-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #636e72;
+    -fx-font-weight: bold;
+}
+
+/* 4.Search Bar */
+.search-box {
+    -fx-background-color: #f1f2f6;
+    -fx-background-radius: 30px;
+    -fx-border-color: transparent;
+    -fx-padding: 12px 20px;
+    -fx-font-size: 14px;
+}
+.search-box:focused {
+    -fx-background-color: white;
+    -fx-border-color: #4facfe; /*Blue border when typing */
+    -fx-border-radius: 30px;
+}
+
+/* 5.The Button */
+.search-button {
+    -fx-background-color: #2d3436; /*Dark button for contrast */
+    -fx-text-fill: white;
+    -fx-background-radius: 30px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-padding: 12px 25px;
+}
+.search-button:hover {
+    -fx-background-color: #000000;
+}
